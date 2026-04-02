@@ -1,0 +1,35 @@
+.header {
+  position: relative;
+  padding: 28px 30px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+}
+
+.title {
+  flex: 0 0 auto; /* stays left */
+  font-weight: bold;
+}
+
+.search {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  text-align: center;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .search {
+    position: static;
+    transform: translateX(-25px);
+    width: 100%;
+  }
+}
